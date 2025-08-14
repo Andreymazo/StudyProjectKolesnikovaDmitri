@@ -1,0 +1,1 @@
+проект Колесникова Дмитрия https://rutube.ru/video/dda912b9e047e0e0216ec442fcd858c7/?utm_source=embed&utm_medium=referral&utm_campaign=logo&utm_content=dda912b9e047e0e0216ec442fcd858c7&utm_term=yastatic.net&t=5659. я публикую его для того, чтобы мне было удобно его изучать, к нему обращаться и фиксировать все. надеюсь он не обидется.
